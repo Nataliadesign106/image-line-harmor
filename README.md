@@ -62,3 +62,4 @@ Learn the partial drawing tools in the Timbre section before anything else. Set 
 Image Line Harmor is a product of Image Line Software, used here as a trademark of its owner. This page is an independent interview style overview and is not affiliated with or endorsed by Image Line.
 
 <!-- m:7c6f65cd91 -->
+
